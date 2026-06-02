@@ -5,8 +5,6 @@ civix.gateway/target/
 civix.identity/target/
 civix.registry/target/
 
-target/
-data/
 docs/
 wiki/
 
