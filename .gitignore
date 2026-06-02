@@ -1,4 +1,10 @@
 HELP.md
+civix.core/target/
+civix.election/target/
+civix.gateway/target/
+civix.identity/target/
+civix.registry/target/
+
 target/
 data/
 docs/
