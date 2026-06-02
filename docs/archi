@@ -1,0 +1,23 @@
+src/main/java
+└── com.example.app
+    ├── domain
+    │   └── entity
+    │       └── User.java
+    │
+    ├── application
+    │   ├── dto
+    │   │   └── user
+    │   │       ├── UserCreateDto.java
+    │   │       ├── UserReadDto.java
+    │   │       └── UserUpdateDto.java
+    │   │
+    │   └── mapper
+    │       └── UserMapper.java
+    │
+    ├── infrastructure
+    │   └── repository
+    │       └── UserRepository.java
+    │
+    └── presentation
+        └── controller
+            └── UserController.java

@@ -1,0 +1,3407 @@
+{
+    "openapi": "3.0.1",
+    "info": {
+        "title": "OpenAPI definition",
+        "version": "v0"
+    },
+    "servers": [{
+            "url": "http://localhost:9005",
+            "description": "Generated server url"
+        }],
+    "security": [{
+            "bearerAuth": []
+        }],
+    "paths": {
+        "/api/tours/{tourId}": {
+            "get": {
+                "tags": ["tour-rest-controller"],
+                "operationId": "get",
+                "parameters": [{
+                        "name": "tourId",
+                        "in": "path",
+                        "required": true,
+                        "schema": {
+                            "type": "integer",
+                            "format": "int32"
+                        }
+                    }],
+                "responses": {
+                    "200": {
+                        "description": "OK",
+                        "content": {
+                            "*/*": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/ApiResponseTourRB"
+                                }
+                            }
+                        }
+                    }
+                },
+                "security": [{
+                        "bearerAuth": []
+                    }]
+            },
+            "put": {
+                "tags": ["tour-rest-controller"],
+                "operationId": "update",
+                "parameters": [{
+                        "name": "tourId",
+                        "in": "path",
+                        "required": true,
+                        "schema": {
+                            "type": "integer",
+                            "format": "int32"
+                        }
+                    }],
+                "requestBody": {
+                    "content": {
+                        "application/json": {
+                            "schema": {
+                                "$ref": "#/components/schemas/TourUpdatePB"
+                            }
+                        }
+                    },
+                    "required": true
+                },
+                "responses": {
+                    "200": {
+                        "description": "OK",
+                        "content": {
+                            "*/*": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/ApiResponseTourRB"
+                                }
+                            }
+                        }
+                    }
+                },
+                "security": [{
+                        "bearerAuth": []
+                    }]
+            }
+        },
+        "/api/tours/{tourId}/regle-electorale": {
+            "get": {
+                "tags": ["tour-rest-controller"],
+                "operationId": "regleElectoralGet",
+                "parameters": [{
+                        "name": "tourId",
+                        "in": "path",
+                        "required": true,
+                        "schema": {
+                            "type": "integer",
+                            "format": "int32"
+                        }
+                    }],
+                "responses": {
+                    "200": {
+                        "description": "OK",
+                        "content": {
+                            "*/*": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/ApiResponseRegleElectoralRB"
+                                }
+                            }
+                        }
+                    }
+                },
+                "security": [{
+                        "bearerAuth": []
+                    }]
+            },
+            "put": {
+                "tags": ["tour-rest-controller"],
+                "operationId": "regleElectoralupdate",
+                "parameters": [{
+                        "name": "tourId",
+                        "in": "path",
+                        "required": true,
+                        "schema": {
+                            "type": "integer",
+                            "format": "int32"
+                        }
+                    }],
+                "requestBody": {
+                    "content": {
+                        "application/json": {
+                            "schema": {
+                                "$ref": "#/components/schemas/RegleElectoralUpdatePB"
+                            }
+                        }
+                    },
+                    "required": true
+                },
+                "responses": {
+                    "200": {
+                        "description": "OK",
+                        "content": {
+                            "*/*": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/ApiResponseRegleElectoralRB"
+                                }
+                            }
+                        }
+                    }
+                },
+                "security": [{
+                        "bearerAuth": []
+                    }]
+            },
+            "post": {
+                "tags": ["tour-rest-controller"],
+                "operationId": "regleElectoralAdd",
+                "parameters": [{
+                        "name": "tourId",
+                        "in": "path",
+                        "required": true,
+                        "schema": {
+                            "type": "integer",
+                            "format": "int32"
+                        }
+                    }],
+                "requestBody": {
+                    "content": {
+                        "application/json": {
+                            "schema": {
+                                "$ref": "#/components/schemas/RegleElectoralCreatePB"
+                            }
+                        }
+                    },
+                    "required": true
+                },
+                "responses": {
+                    "200": {
+                        "description": "OK",
+                        "content": {
+                            "*/*": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/ApiResponseRegleElectoralRB"
+                                }
+                            }
+                        }
+                    }
+                },
+                "security": [{
+                        "bearerAuth": []
+                    }]
+            }
+        },
+        "/api/scrutins/{scrutinId}": {
+            "get": {
+                "tags": ["scrutin-rest-controller"],
+                "operationId": "get_1",
+                "parameters": [{
+                        "name": "scrutinId",
+                        "in": "path",
+                        "required": true,
+                        "schema": {
+                            "type": "integer",
+                            "format": "int32"
+                        }
+                    }],
+                "responses": {
+                    "200": {
+                        "description": "OK",
+                        "content": {
+                            "*/*": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/ApiResponseScrutinRB"
+                                }
+                            }
+                        }
+                    }
+                },
+                "security": [{
+                        "bearerAuth": []
+                    }]
+            },
+            "put": {
+                "tags": ["scrutin-rest-controller"],
+                "operationId": "update_1",
+                "parameters": [{
+                        "name": "scrutinId",
+                        "in": "path",
+                        "required": true,
+                        "schema": {
+                            "type": "integer",
+                            "format": "int32"
+                        }
+                    }],
+                "requestBody": {
+                    "content": {
+                        "application/json": {
+                            "schema": {
+                                "$ref": "#/components/schemas/ScrutinUpdatePB"
+                            }
+                        }
+                    },
+                    "required": true
+                },
+                "responses": {
+                    "200": {
+                        "description": "OK",
+                        "content": {
+                            "*/*": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/ApiResponseScrutinRB"
+                                }
+                            }
+                        }
+                    }
+                },
+                "security": [{
+                        "bearerAuth": []
+                    }]
+            }
+        },
+        "/api/scrutins/{scrutinId}/postes/{posteId}": {
+            "put": {
+                "tags": ["scrutin-rest-controller"],
+                "operationId": "posteUpdate",
+                "parameters": [{
+                        "name": "scrutinId",
+                        "in": "path",
+                        "required": true,
+                        "schema": {
+                            "type": "integer",
+                            "format": "int32"
+                        }
+                    }, {
+                        "name": "posteId",
+                        "in": "path",
+                        "required": true,
+                        "schema": {
+                            "type": "integer",
+                            "format": "int32"
+                        }
+                    }],
+                "requestBody": {
+                    "content": {
+                        "application/json": {
+                            "schema": {
+                                "$ref": "#/components/schemas/PosteUpdatePB"
+                            }
+                        }
+                    },
+                    "required": true
+                },
+                "responses": {
+                    "200": {
+                        "description": "OK",
+                        "content": {
+                            "*/*": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/ApiResponsePosteRB"
+                                }
+                            }
+                        }
+                    }
+                },
+                "security": [{
+                        "bearerAuth": []
+                    }]
+            },
+            "delete": {
+                "tags": ["scrutin-rest-controller"],
+                "operationId": "posteDelete",
+                "parameters": [{
+                        "name": "scrutinId",
+                        "in": "path",
+                        "required": true,
+                        "schema": {
+                            "type": "integer",
+                            "format": "int32"
+                        }
+                    }, {
+                        "name": "posteId",
+                        "in": "path",
+                        "required": true,
+                        "schema": {
+                            "type": "integer",
+                            "format": "int32"
+                        }
+                    }],
+                "responses": {
+                    "200": {
+                        "description": "OK",
+                        "content": {
+                            "*/*": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/ApiResponseString"
+                                }
+                            }
+                        }
+                    }
+                },
+                "security": [{
+                        "bearerAuth": []
+                    }]
+            }
+        },
+        "/api/organisations": {
+            "put": {
+                "tags": ["organisation-rest-controller"],
+                "operationId": "update_2",
+                "requestBody": {
+                    "content": {
+                        "application/json": {
+                            "schema": {
+                                "$ref": "#/components/schemas/OrganisationUpdatePB"
+                            }
+                        }
+                    },
+                    "required": true
+                },
+                "responses": {
+                    "200": {
+                        "description": "OK",
+                        "content": {
+                            "*/*": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/ApiResponseOrganisationRB"
+                                }
+                            }
+                        }
+                    }
+                },
+                "security": [{
+                        "bearerAuth": []
+                    }]
+            },
+            "post": {
+                "tags": ["organisation-rest-controller"],
+                "operationId": "create_2",
+                "requestBody": {
+                    "content": {
+                        "application/json": {
+                            "schema": {
+                                "$ref": "#/components/schemas/OrganisationCreatePB"
+                            }
+                        }
+                    },
+                    "required": true
+                },
+                "responses": {
+                    "200": {
+                        "description": "OK",
+                        "content": {
+                            "*/*": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/ApiResponseOrganisationRB"
+                                }
+                            }
+                        }
+                    }
+                },
+                "security": [{
+                        "bearerAuth": []
+                    }]
+            }
+        },
+        "/api/listes/{listeId}": {
+            "get": {
+                "tags": ["liste-rest-controller"],
+                "operationId": "get_3",
+                "parameters": [{
+                        "name": "listeId",
+                        "in": "path",
+                        "required": true,
+                        "schema": {
+                            "type": "integer",
+                            "format": "int32"
+                        }
+                    }],
+                "responses": {
+                    "200": {
+                        "description": "OK",
+                        "content": {
+                            "*/*": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/ApiResponseListeRB"
+                                }
+                            }
+                        }
+                    }
+                },
+                "security": [{
+                        "bearerAuth": []
+                    }]
+            },
+            "put": {
+                "tags": ["liste-rest-controller"],
+                "operationId": "update_3",
+                "parameters": [{
+                        "name": "listeId",
+                        "in": "path",
+                        "required": true,
+                        "schema": {
+                            "type": "integer",
+                            "format": "int32"
+                        }
+                    }],
+                "requestBody": {
+                    "content": {
+                        "application/json": {
+                            "schema": {
+                                "$ref": "#/components/schemas/ListeUpdatePB"
+                            }
+                        }
+                    },
+                    "required": true
+                },
+                "responses": {
+                    "200": {
+                        "description": "OK",
+                        "content": {
+                            "*/*": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/ApiResponseListeRB"
+                                }
+                            }
+                        }
+                    }
+                },
+                "security": [{
+                        "bearerAuth": []
+                    }]
+            }
+        },
+        "/api/elections/{electionId}": {
+            "get": {
+                "tags": ["election-rest-controller"],
+                "operationId": "get_4",
+                "parameters": [{
+                        "name": "electionId",
+                        "in": "path",
+                        "required": true,
+                        "schema": {
+                            "type": "integer",
+                            "format": "int32"
+                        }
+                    }],
+                "responses": {
+                    "200": {
+                        "description": "OK",
+                        "content": {
+                            "*/*": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/ApiResponseElectionRB"
+                                }
+                            }
+                        }
+                    }
+                },
+                "security": [{
+                        "bearerAuth": []
+                    }]
+            },
+            "put": {
+                "tags": ["election-rest-controller"],
+                "operationId": "update_4",
+                "parameters": [{
+                        "name": "electionId",
+                        "in": "path",
+                        "required": true,
+                        "schema": {
+                            "type": "integer",
+                            "format": "int32"
+                        }
+                    }],
+                "requestBody": {
+                    "content": {
+                        "application/json": {
+                            "schema": {
+                                "$ref": "#/components/schemas/ElectionUpdatePB"
+                            }
+                        }
+                    },
+                    "required": true
+                },
+                "responses": {
+                    "200": {
+                        "description": "OK",
+                        "content": {
+                            "*/*": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/ApiResponseElectionRB"
+                                }
+                            }
+                        }
+                    }
+                },
+                "security": [{
+                        "bearerAuth": []
+                    }]
+            }
+        },
+        "/api/colleges/{collegeId}": {
+            "get": {
+                "tags": ["college-rest-controller"],
+                "operationId": "get_5",
+                "parameters": [{
+                        "name": "collegeId",
+                        "in": "path",
+                        "required": true,
+                        "schema": {
+                            "type": "integer",
+                            "format": "int32"
+                        }
+                    }],
+                "responses": {
+                    "200": {
+                        "description": "OK",
+                        "content": {
+                            "*/*": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/ApiResponseCollegeRB"
+                                }
+                            }
+                        }
+                    }
+                },
+                "security": [{
+                        "bearerAuth": []
+                    }]
+            },
+            "put": {
+                "tags": ["college-rest-controller"],
+                "operationId": "update_5",
+                "parameters": [{
+                        "name": "collegeId",
+                        "in": "path",
+                        "required": true,
+                        "schema": {
+                            "type": "integer",
+                            "format": "int32"
+                        }
+                    }],
+                "requestBody": {
+                    "content": {
+                        "application/json": {
+                            "schema": {
+                                "$ref": "#/components/schemas/CollegeUpdatePB"
+                            }
+                        }
+                    },
+                    "required": true
+                },
+                "responses": {
+                    "200": {
+                        "description": "OK",
+                        "content": {
+                            "*/*": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/ApiResponseCollegeRB"
+                                }
+                            }
+                        }
+                    }
+                },
+                "security": [{
+                        "bearerAuth": []
+                    }]
+            }
+        },
+        "/api/candidats/{candidatId}": {
+            "get": {
+                "tags": ["candidat-rest-controller"],
+                "operationId": "get_6",
+                "parameters": [{
+                        "name": "candidatId",
+                        "in": "path",
+                        "required": true,
+                        "schema": {
+                            "type": "integer",
+                            "format": "int32"
+                        }
+                    }],
+                "responses": {
+                    "200": {
+                        "description": "OK",
+                        "content": {
+                            "*/*": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/ApiResponseCandidatRB"
+                                }
+                            }
+                        }
+                    }
+                },
+                "security": [{
+                        "bearerAuth": []
+                    }]
+            },
+            "put": {
+                "tags": ["candidat-rest-controller"],
+                "operationId": "update_6",
+                "parameters": [{
+                        "name": "candidatId",
+                        "in": "path",
+                        "required": true,
+                        "schema": {
+                            "type": "integer",
+                            "format": "int32"
+                        }
+                    }],
+                "requestBody": {
+                    "content": {
+                        "application/json": {
+                            "schema": {
+                                "$ref": "#/components/schemas/CandidatUpdatePB"
+                            }
+                        }
+                    },
+                    "required": true
+                },
+                "responses": {
+                    "200": {
+                        "description": "OK",
+                        "content": {
+                            "*/*": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/ApiResponseCandidatRB"
+                                }
+                            }
+                        }
+                    }
+                },
+                "security": [{
+                        "bearerAuth": []
+                    }]
+            }
+        },
+        "/api/bureaux/{bureauId}": {
+            "get": {
+                "tags": ["bureau-rest-controller"],
+                "operationId": "get_7",
+                "parameters": [{
+                        "name": "bureauId",
+                        "in": "path",
+                        "required": true,
+                        "schema": {
+                            "type": "integer",
+                            "format": "int32"
+                        }
+                    }],
+                "responses": {
+                    "200": {
+                        "description": "OK",
+                        "content": {
+                            "*/*": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/ApiResponseBureauRB"
+                                }
+                            }
+                        }
+                    }
+                },
+                "security": [{
+                        "bearerAuth": []
+                    }]
+            },
+            "put": {
+                "tags": ["bureau-rest-controller"],
+                "operationId": "update_7",
+                "parameters": [{
+                        "name": "bureauId",
+                        "in": "path",
+                        "required": true,
+                        "schema": {
+                            "type": "integer",
+                            "format": "int32"
+                        }
+                    }],
+                "requestBody": {
+                    "content": {
+                        "application/json": {
+                            "schema": {
+                                "$ref": "#/components/schemas/BureauUpdatePB"
+                            }
+                        }
+                    },
+                    "required": true
+                },
+                "responses": {
+                    "200": {
+                        "description": "OK",
+                        "content": {
+                            "*/*": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/ApiResponseBureauRB"
+                                }
+                            }
+                        }
+                    }
+                },
+                "security": [{
+                        "bearerAuth": []
+                    }]
+            }
+        },
+        "/api/bureaux/{bureauId}/membres/{membreId}": {
+            "put": {
+                "tags": ["bureau-rest-controller"],
+                "operationId": "membresUpdate",
+                "parameters": [{
+                        "name": "bureauId",
+                        "in": "path",
+                        "required": true,
+                        "schema": {
+                            "type": "integer",
+                            "format": "int32"
+                        }
+                    }, {
+                        "name": "membreId",
+                        "in": "path",
+                        "required": true,
+                        "schema": {
+                            "type": "integer",
+                            "format": "int32"
+                        }
+                    }],
+                "requestBody": {
+                    "content": {
+                        "application/json": {
+                            "schema": {
+                                "$ref": "#/components/schemas/MembreBvUpdatePB"
+                            }
+                        }
+                    },
+                    "required": true
+                },
+                "responses": {
+                    "200": {
+                        "description": "OK",
+                        "content": {
+                            "*/*": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/ApiResponseMembreBvRB"
+                                }
+                            }
+                        }
+                    }
+                },
+                "security": [{
+                        "bearerAuth": []
+                    }]
+            },
+            "delete": {
+                "tags": ["bureau-rest-controller"],
+                "operationId": "membresDelete",
+                "parameters": [{
+                        "name": "bureauId",
+                        "in": "path",
+                        "required": true,
+                        "schema": {
+                            "type": "integer",
+                            "format": "int32"
+                        }
+                    }, {
+                        "name": "membreId",
+                        "in": "path",
+                        "required": true,
+                        "schema": {
+                            "type": "integer",
+                            "format": "int32"
+                        }
+                    }],
+                "responses": {
+                    "200": {
+                        "description": "OK",
+                        "content": {
+                            "*/*": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/ApiResponseString"
+                                }
+                            }
+                        }
+                    }
+                },
+                "security": [{
+                        "bearerAuth": []
+                    }]
+            }
+        },
+        "/api/tours": {
+            "get": {
+                "tags": ["tour-rest-controller"],
+                "operationId": "list",
+                "parameters": [{
+                        "name": "scrutinId",
+                        "in": "query",
+                        "required": true,
+                        "schema": {
+                            "type": "integer",
+                            "format": "int32"
+                        }
+                    }],
+                "responses": {
+                    "200": {
+                        "description": "OK",
+                        "content": {
+                            "*/*": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/ApiResponseListTourRB"
+                                }
+                            }
+                        }
+                    }
+                },
+                "security": [{
+                        "bearerAuth": []
+                    }]
+            },
+            "post": {
+                "tags": ["tour-rest-controller"],
+                "operationId": "create",
+                "requestBody": {
+                    "content": {
+                        "application/json": {
+                            "schema": {
+                                "$ref": "#/components/schemas/TourCreatePB"
+                            }
+                        }
+                    },
+                    "required": true
+                },
+                "responses": {
+                    "200": {
+                        "description": "OK",
+                        "content": {
+                            "*/*": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/ApiResponseTourRB"
+                                }
+                            }
+                        }
+                    }
+                },
+                "security": [{
+                        "bearerAuth": []
+                    }]
+            }
+        },
+        "/api/tours/{tourId}/participations": {
+            "get": {
+                "tags": ["tour-rest-controller"],
+                "operationId": "participationsList",
+                "parameters": [{
+                        "name": "tourId",
+                        "in": "path",
+                        "required": true,
+                        "schema": {
+                            "type": "integer",
+                            "format": "int32"
+                        }
+                    }],
+                "responses": {
+                    "200": {
+                        "description": "OK",
+                        "content": {
+                            "*/*": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/ApiResponseListParticipationRB"
+                                }
+                            }
+                        }
+                    }
+                },
+                "security": [{
+                        "bearerAuth": []
+                    }]
+            },
+            "post": {
+                "tags": ["tour-rest-controller"],
+                "operationId": "participationsAdd",
+                "parameters": [{
+                        "name": "tourId",
+                        "in": "path",
+                        "required": true,
+                        "schema": {
+                            "type": "integer",
+                            "format": "int32"
+                        }
+                    }],
+                "requestBody": {
+                    "content": {
+                        "application/json": {
+                            "schema": {
+                                "$ref": "#/components/schemas/ParticipationCreatePB"
+                            }
+                        }
+                    },
+                    "required": true
+                },
+                "responses": {
+                    "200": {
+                        "description": "OK",
+                        "content": {
+                            "*/*": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/ApiResponseParticipationRB"
+                                }
+                            }
+                        }
+                    }
+                },
+                "security": [{
+                        "bearerAuth": []
+                    }]
+            }
+        },
+        "/api/scrutins": {
+            "get": {
+                "tags": ["scrutin-rest-controller"],
+                "operationId": "list_1",
+                "parameters": [{
+                        "name": "collegeId",
+                        "in": "query",
+                        "required": true,
+                        "schema": {
+                            "type": "integer",
+                            "format": "int32"
+                        }
+                    }],
+                "responses": {
+                    "200": {
+                        "description": "OK",
+                        "content": {
+                            "*/*": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/ApiResponseListScrutinRB"
+                                }
+                            }
+                        }
+                    }
+                },
+                "security": [{
+                        "bearerAuth": []
+                    }]
+            },
+            "post": {
+                "tags": ["scrutin-rest-controller"],
+                "operationId": "create_1",
+                "requestBody": {
+                    "content": {
+                        "application/json": {
+                            "schema": {
+                                "$ref": "#/components/schemas/ScrutinCreatePB"
+                            }
+                        }
+                    },
+                    "required": true
+                },
+                "responses": {
+                    "200": {
+                        "description": "OK",
+                        "content": {
+                            "*/*": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/ApiResponseScrutinRB"
+                                }
+                            }
+                        }
+                    }
+                },
+                "security": [{
+                        "bearerAuth": []
+                    }]
+            }
+        },
+        "/api/scrutins/{scrutinId}/postes": {
+            "get": {
+                "tags": ["scrutin-rest-controller"],
+                "operationId": "posteList",
+                "parameters": [{
+                        "name": "scrutinId",
+                        "in": "path",
+                        "required": true,
+                        "schema": {
+                            "type": "integer",
+                            "format": "int32"
+                        }
+                    }],
+                "responses": {
+                    "200": {
+                        "description": "OK",
+                        "content": {
+                            "*/*": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/ApiResponseListPosteRB"
+                                }
+                            }
+                        }
+                    }
+                },
+                "security": [{
+                        "bearerAuth": []
+                    }]
+            },
+            "post": {
+                "tags": ["scrutin-rest-controller"],
+                "operationId": "posteAdd",
+                "parameters": [{
+                        "name": "scrutinId",
+                        "in": "path",
+                        "required": true,
+                        "schema": {
+                            "type": "integer",
+                            "format": "int32"
+                        }
+                    }],
+                "requestBody": {
+                    "content": {
+                        "application/json": {
+                            "schema": {
+                                "$ref": "#/components/schemas/PosteCreatePB"
+                            }
+                        }
+                    },
+                    "required": true
+                },
+                "responses": {
+                    "200": {
+                        "description": "OK",
+                        "content": {
+                            "*/*": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/ApiResponsePosteRB"
+                                }
+                            }
+                        }
+                    }
+                },
+                "security": [{
+                        "bearerAuth": []
+                    }]
+            }
+        },
+        "/api/listes": {
+            "get": {
+                "tags": ["liste-rest-controller"],
+                "operationId": "list_2",
+                "parameters": [{
+                        "name": "scrutinId",
+                        "in": "query",
+                        "required": true,
+                        "schema": {
+                            "type": "integer",
+                            "format": "int32"
+                        }
+                    }],
+                "responses": {
+                    "200": {
+                        "description": "OK",
+                        "content": {
+                            "*/*": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/ApiResponseListListeRB"
+                                }
+                            }
+                        }
+                    }
+                },
+                "security": [{
+                        "bearerAuth": []
+                    }]
+            },
+            "post": {
+                "tags": ["liste-rest-controller"],
+                "operationId": "create_3",
+                "requestBody": {
+                    "content": {
+                        "application/json": {
+                            "schema": {
+                                "$ref": "#/components/schemas/ListeCreatePB"
+                            }
+                        }
+                    },
+                    "required": true
+                },
+                "responses": {
+                    "200": {
+                        "description": "OK",
+                        "content": {
+                            "*/*": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/ApiResponseListeRB"
+                                }
+                            }
+                        }
+                    }
+                },
+                "security": [{
+                        "bearerAuth": []
+                    }]
+            }
+        },
+        "/api/listes/{listeId}/formations": {
+            "get": {
+                "tags": ["liste-rest-controller"],
+                "operationId": "formationsList",
+                "parameters": [{
+                        "name": "listeId",
+                        "in": "path",
+                        "required": true,
+                        "schema": {
+                            "type": "integer",
+                            "format": "int32"
+                        }
+                    }],
+                "responses": {
+                    "200": {
+                        "description": "OK",
+                        "content": {
+                            "*/*": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/ApiResponseListFormationListeRB"
+                                }
+                            }
+                        }
+                    }
+                },
+                "security": [{
+                        "bearerAuth": []
+                    }]
+            },
+            "post": {
+                "tags": ["liste-rest-controller"],
+                "operationId": "formationsAdd",
+                "parameters": [{
+                        "name": "listeId",
+                        "in": "path",
+                        "required": true,
+                        "schema": {
+                            "type": "integer",
+                            "format": "int32"
+                        }
+                    }],
+                "requestBody": {
+                    "content": {
+                        "application/json": {
+                            "schema": {
+                                "$ref": "#/components/schemas/FormationListeCreatePB"
+                            }
+                        }
+                    },
+                    "required": true
+                },
+                "responses": {
+                    "200": {
+                        "description": "OK",
+                        "content": {
+                            "*/*": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/ApiResponseFormationListeRB"
+                                }
+                            }
+                        }
+                    }
+                },
+                "security": [{
+                        "bearerAuth": []
+                    }]
+            }
+        },
+        "/api/elections": {
+            "get": {
+                "tags": ["election-rest-controller"],
+                "operationId": "list_3",
+                "responses": {
+                    "200": {
+                        "description": "OK",
+                        "content": {
+                            "*/*": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/ApiResponseListElectionRB"
+                                }
+                            }
+                        }
+                    }
+                },
+                "security": [{
+                        "bearerAuth": []
+                    }]
+            },
+            "post": {
+                "tags": ["election-rest-controller"],
+                "operationId": "create_4",
+                "requestBody": {
+                    "content": {
+                        "application/json": {
+                            "schema": {
+                                "$ref": "#/components/schemas/ElectionCreatePB"
+                            }
+                        }
+                    },
+                    "required": true
+                },
+                "responses": {
+                    "200": {
+                        "description": "OK",
+                        "content": {
+                            "*/*": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/ApiResponseElectionRB"
+                                }
+                            }
+                        }
+                    }
+                },
+                "security": [{
+                        "bearerAuth": []
+                    }]
+            }
+        },
+        "/api/colleges": {
+            "get": {
+                "tags": ["college-rest-controller"],
+                "operationId": "list_4",
+                "parameters": [{
+                        "name": "electionId",
+                        "in": "query",
+                        "required": true,
+                        "schema": {
+                            "type": "integer",
+                            "format": "int32"
+                        }
+                    }],
+                "responses": {
+                    "200": {
+                        "description": "OK",
+                        "content": {
+                            "*/*": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/ApiResponseListCollegeRB"
+                                }
+                            }
+                        }
+                    }
+                },
+                "security": [{
+                        "bearerAuth": []
+                    }]
+            },
+            "post": {
+                "tags": ["college-rest-controller"],
+                "operationId": "create_5",
+                "requestBody": {
+                    "content": {
+                        "application/json": {
+                            "schema": {
+                                "$ref": "#/components/schemas/CollegeCreatePB"
+                            }
+                        }
+                    },
+                    "required": true
+                },
+                "responses": {
+                    "200": {
+                        "description": "OK",
+                        "content": {
+                            "*/*": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/ApiResponseCollegeRB"
+                                }
+                            }
+                        }
+                    }
+                },
+                "security": [{
+                        "bearerAuth": []
+                    }]
+            }
+        },
+        "/api/colleges/{collegeId}/bureaux-centraux": {
+            "get": {
+                "tags": ["college-rest-controller"],
+                "operationId": "bureauCentralList",
+                "parameters": [{
+                        "name": "collegeId",
+                        "in": "path",
+                        "required": true,
+                        "schema": {
+                            "type": "integer",
+                            "format": "int32"
+                        }
+                    }],
+                "responses": {
+                    "200": {
+                        "description": "OK",
+                        "content": {
+                            "*/*": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/ApiResponseListBureauCentralRB"
+                                }
+                            }
+                        }
+                    }
+                },
+                "security": [{
+                        "bearerAuth": []
+                    }]
+            },
+            "post": {
+                "tags": ["college-rest-controller"],
+                "operationId": "bureauCentralAdd",
+                "parameters": [{
+                        "name": "collegeId",
+                        "in": "path",
+                        "required": true,
+                        "schema": {
+                            "type": "integer",
+                            "format": "int32"
+                        }
+                    }],
+                "requestBody": {
+                    "content": {
+                        "application/json": {
+                            "schema": {
+                                "$ref": "#/components/schemas/BureauCentralCreatePB"
+                            }
+                        }
+                    },
+                    "required": true
+                },
+                "responses": {
+                    "200": {
+                        "description": "OK",
+                        "content": {
+                            "*/*": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/ApiResponseBureauCentralRB"
+                                }
+                            }
+                        }
+                    }
+                },
+                "security": [{
+                        "bearerAuth": []
+                    }]
+            }
+        },
+        "/api/candidats": {
+            "get": {
+                "tags": ["candidat-rest-controller"],
+                "operationId": "list_5",
+                "parameters": [{
+                        "name": "listeId",
+                        "in": "query",
+                        "required": false,
+                        "schema": {
+                            "type": "integer",
+                            "format": "int32"
+                        }
+                    }, {
+                        "name": "posteId",
+                        "in": "query",
+                        "required": false,
+                        "schema": {
+                            "type": "integer",
+                            "format": "int32"
+                        }
+                    }],
+                "responses": {
+                    "200": {
+                        "description": "OK",
+                        "content": {
+                            "*/*": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/ApiResponseListCandidatRB"
+                                }
+                            }
+                        }
+                    }
+                },
+                "security": [{
+                        "bearerAuth": []
+                    }]
+            },
+            "post": {
+                "tags": ["candidat-rest-controller"],
+                "operationId": "create_6",
+                "requestBody": {
+                    "content": {
+                        "application/json": {
+                            "schema": {
+                                "$ref": "#/components/schemas/CandidatCreatePB"
+                            }
+                        }
+                    },
+                    "required": true
+                },
+                "responses": {
+                    "200": {
+                        "description": "OK",
+                        "content": {
+                            "*/*": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/ApiResponseCandidatRB"
+                                }
+                            }
+                        }
+                    }
+                },
+                "security": [{
+                        "bearerAuth": []
+                    }]
+            }
+        },
+        "/api/bureaux": {
+            "get": {
+                "tags": ["bureau-rest-controller"],
+                "operationId": "list_6",
+                "parameters": [{
+                        "name": "collegeId",
+                        "in": "query",
+                        "required": false,
+                        "schema": {
+                            "type": "integer",
+                            "format": "int32"
+                        }
+                    }, {
+                        "name": "bureauCentralId",
+                        "in": "query",
+                        "required": false,
+                        "schema": {
+                            "type": "integer",
+                            "format": "int32"
+                        }
+                    }],
+                "responses": {
+                    "200": {
+                        "description": "OK",
+                        "content": {
+                            "*/*": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/ApiResponseListBureauRB"
+                                }
+                            }
+                        }
+                    }
+                },
+                "security": [{
+                        "bearerAuth": []
+                    }]
+            },
+            "post": {
+                "tags": ["bureau-rest-controller"],
+                "operationId": "create_7",
+                "requestBody": {
+                    "content": {
+                        "application/json": {
+                            "schema": {
+                                "$ref": "#/components/schemas/BureauCreatePB"
+                            }
+                        }
+                    },
+                    "required": true
+                },
+                "responses": {
+                    "200": {
+                        "description": "OK",
+                        "content": {
+                            "*/*": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/ApiResponseBureauRB"
+                                }
+                            }
+                        }
+                    }
+                },
+                "security": [{
+                        "bearerAuth": []
+                    }]
+            }
+        },
+        "/api/bureaux/{bureauId}/membres": {
+            "get": {
+                "tags": ["bureau-rest-controller"],
+                "operationId": "membresList",
+                "parameters": [{
+                        "name": "bureauId",
+                        "in": "path",
+                        "required": true,
+                        "schema": {
+                            "type": "integer",
+                            "format": "int32"
+                        }
+                    }],
+                "responses": {
+                    "200": {
+                        "description": "OK",
+                        "content": {
+                            "*/*": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/ApiResponseListMembreBvRB"
+                                }
+                            }
+                        }
+                    }
+                },
+                "security": [{
+                        "bearerAuth": []
+                    }]
+            },
+            "post": {
+                "tags": ["bureau-rest-controller"],
+                "operationId": "membresAdd",
+                "parameters": [{
+                        "name": "bureauId",
+                        "in": "path",
+                        "required": true,
+                        "schema": {
+                            "type": "integer",
+                            "format": "int32"
+                        }
+                    }],
+                "requestBody": {
+                    "content": {
+                        "application/json": {
+                            "schema": {
+                                "$ref": "#/components/schemas/MembreBvCreateOnBureauPB"
+                            }
+                        }
+                    },
+                    "required": true
+                },
+                "responses": {
+                    "200": {
+                        "description": "OK",
+                        "content": {
+                            "*/*": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/ApiResponseMembreBvRB"
+                                }
+                            }
+                        }
+                    }
+                },
+                "security": [{
+                        "bearerAuth": []
+                    }]
+            }
+        },
+        "/api/bureaux/{bureauId}/electeurs": {
+            "get": {
+                "tags": ["bureau-rest-controller"],
+                "operationId": "electeursList",
+                "parameters": [{
+                        "name": "bureauId",
+                        "in": "path",
+                        "required": true,
+                        "schema": {
+                            "type": "integer",
+                            "format": "int32"
+                        }
+                    }],
+                "responses": {
+                    "200": {
+                        "description": "OK",
+                        "content": {
+                            "*/*": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/ApiResponseListElecteurRB"
+                                }
+                            }
+                        }
+                    }
+                },
+                "security": [{
+                        "bearerAuth": []
+                    }]
+            },
+            "post": {
+                "tags": ["bureau-rest-controller"],
+                "operationId": "electeursAdd",
+                "parameters": [{
+                        "name": "bureauId",
+                        "in": "path",
+                        "required": true,
+                        "schema": {
+                            "type": "integer",
+                            "format": "int32"
+                        }
+                    }],
+                "requestBody": {
+                    "content": {
+                        "application/json": {
+                            "schema": {
+                                "$ref": "#/components/schemas/ElecteurCreatePB"
+                            }
+                        }
+                    },
+                    "required": true
+                },
+                "responses": {
+                    "200": {
+                        "description": "OK",
+                        "content": {
+                            "*/*": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/ApiResponseElecteurRB"
+                                }
+                            }
+                        }
+                    }
+                },
+                "security": [{
+                        "bearerAuth": []
+                    }]
+            }
+        },
+        "/api/organisations/{organisationId}": {
+            "get": {
+                "tags": ["organisation-rest-controller"],
+                "operationId": "get_2",
+                "parameters": [{
+                        "name": "organisationId",
+                        "in": "path",
+                        "required": true,
+                        "schema": {
+                            "type": "integer",
+                            "format": "int32"
+                        }
+                    }],
+                "responses": {
+                    "200": {
+                        "description": "OK",
+                        "content": {
+                            "*/*": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/ApiResponseOrganisationRB"
+                                }
+                            }
+                        }
+                    }
+                },
+                "security": [{
+                        "bearerAuth": []
+                    }]
+            }
+        },
+        "/api/organisations/{organisationId}/utilisateurs": {
+            "get": {
+                "tags": ["organisation-rest-controller"],
+                "operationId": "listeLtilisateurs",
+                "parameters": [{
+                        "name": "organisationId",
+                        "in": "path",
+                        "required": true,
+                        "schema": {
+                            "type": "integer",
+                            "format": "int32"
+                        }
+                    }],
+                "responses": {
+                    "200": {
+                        "description": "OK",
+                        "content": {
+                            "*/*": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/ApiResponseListUtilisateurReadRB"
+                                }
+                            }
+                        }
+                    }
+                },
+                "security": [{
+                        "bearerAuth": []
+                    }]
+            }
+        },
+        "/api/tours/{tourId}/participations/{participationId}": {
+            "delete": {
+                "tags": ["tour-rest-controller"],
+                "operationId": "participationsDelete",
+                "parameters": [{
+                        "name": "tourId",
+                        "in": "path",
+                        "required": true,
+                        "schema": {
+                            "type": "integer",
+                            "format": "int32"
+                        }
+                    }, {
+                        "name": "participationId",
+                        "in": "path",
+                        "required": true,
+                        "schema": {
+                            "type": "integer",
+                            "format": "int32"
+                        }
+                    }],
+                "responses": {
+                    "200": {
+                        "description": "OK",
+                        "content": {
+                            "*/*": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/ApiResponseString"
+                                }
+                            }
+                        }
+                    }
+                },
+                "security": [{
+                        "bearerAuth": []
+                    }]
+            }
+        },
+        "/api/listes/{listeId}/formations/{formationListeId}": {
+            "delete": {
+                "tags": ["liste-rest-controller"],
+                "operationId": "formationsDelete",
+                "parameters": [{
+                        "name": "listeId",
+                        "in": "path",
+                        "required": true,
+                        "schema": {
+                            "type": "integer",
+                            "format": "int32"
+                        }
+                    }, {
+                        "name": "formationListeId",
+                        "in": "path",
+                        "required": true,
+                        "schema": {
+                            "type": "integer",
+                            "format": "int32"
+                        }
+                    }],
+                "responses": {
+                    "200": {
+                        "description": "OK",
+                        "content": {
+                            "*/*": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/ApiResponseString"
+                                }
+                            }
+                        }
+                    }
+                },
+                "security": [{
+                        "bearerAuth": []
+                    }]
+            }
+        },
+        "/api/bureaux/{bureauId}/electeurs/{electeurId}": {
+            "delete": {
+                "tags": ["bureau-rest-controller"],
+                "operationId": "electeursDelete",
+                "parameters": [{
+                        "name": "bureauId",
+                        "in": "path",
+                        "required": true,
+                        "schema": {
+                            "type": "integer",
+                            "format": "int32"
+                        }
+                    }, {
+                        "name": "electeurId",
+                        "in": "path",
+                        "required": true,
+                        "schema": {
+                            "type": "integer",
+                            "format": "int32"
+                        }
+                    }],
+                "responses": {
+                    "200": {
+                        "description": "OK",
+                        "content": {
+                            "*/*": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/ApiResponseObject"
+                                }
+                            }
+                        }
+                    }
+                },
+                "security": [{
+                        "bearerAuth": []
+                    }]
+            }
+        }
+    },
+    "components": {
+        "schemas": {
+            "TourUpdatePB": {
+                "required": ["numero"],
+                "type": "object",
+                "properties": {
+                    "numero": {
+                        "type": "integer",
+                        "format": "int32"
+                    },
+                    "dateDebut": {
+                        "type": "string",
+                        "format": "date-time"
+                    },
+                    "dateFin": {
+                        "type": "string",
+                        "format": "date-time"
+                    }
+                }
+            },
+            "ApiResponseTourRB": {
+                "type": "object",
+                "properties": {
+                    "success": {
+                        "type": "boolean"
+                    },
+                    "message": {
+                        "type": "string"
+                    },
+                    "code": {
+                        "type": "string"
+                    },
+                    "data": {
+                        "$ref": "#/components/schemas/TourRB"
+                    }
+                }
+            },
+            "TourRB": {
+                "type": "object",
+                "properties": {
+                    "id": {
+                        "type": "integer",
+                        "format": "int32"
+                    },
+                    "numero": {
+                        "type": "integer",
+                        "format": "int32"
+                    },
+                    "dateDebut": {
+                        "type": "string",
+                        "format": "date-time"
+                    },
+                    "dateFin": {
+                        "type": "string",
+                        "format": "date-time"
+                    },
+                    "statut": {
+                        "type": "string"
+                    },
+                    "scrutinId": {
+                        "type": "integer",
+                        "format": "int32"
+                    },
+                    "createdAt": {
+                        "type": "string",
+                        "format": "date-time"
+                    },
+                    "updatedAt": {
+                        "type": "string",
+                        "format": "date-time"
+                    }
+                }
+            },
+            "RegleElectoralUpdatePB": {
+                "required": ["modeRepartition"],
+                "type": "object",
+                "properties": {
+                    "quorum": {
+                        "type": "number"
+                    },
+                    "majoriteAbsolue": {
+                        "type": "integer",
+                        "format": "int32"
+                    },
+                    "majoritePourcentage": {
+                        "type": "number"
+                    },
+                    "seuilAccesTourSuivant": {
+                        "type": "number"
+                    },
+                    "maxCandidatsTourSuivant": {
+                        "type": "integer",
+                        "format": "int32"
+                    },
+                    "modeRepartition": {
+                        "type": "string"
+                    },
+                    "seuilElimination": {
+                        "type": "number"
+                    }
+                }
+            },
+            "ApiResponseRegleElectoralRB": {
+                "type": "object",
+                "properties": {
+                    "success": {
+                        "type": "boolean"
+                    },
+                    "message": {
+                        "type": "string"
+                    },
+                    "code": {
+                        "type": "string"
+                    },
+                    "data": {
+                        "$ref": "#/components/schemas/RegleElectoralRB"
+                    }
+                }
+            },
+            "RegleElectoralRB": {
+                "type": "object",
+                "properties": {
+                    "id": {
+                        "type": "integer",
+                        "format": "int32"
+                    },
+                    "quorum": {
+                        "type": "number"
+                    },
+                    "majoriteAbsolue": {
+                        "type": "integer",
+                        "format": "int32"
+                    },
+                    "majoritePourcentage": {
+                        "type": "number"
+                    },
+                    "seuilAccesTourSuivant": {
+                        "type": "number"
+                    },
+                    "maxCandidatsTourSuivant": {
+                        "type": "integer",
+                        "format": "int32"
+                    },
+                    "modeRepartition": {
+                        "type": "string"
+                    },
+                    "seuilElimination": {
+                        "type": "number"
+                    },
+                    "tourId": {
+                        "type": "integer",
+                        "format": "int32"
+                    },
+                    "createdAt": {
+                        "type": "string",
+                        "format": "date-time"
+                    },
+                    "updatedAt": {
+                        "type": "string",
+                        "format": "date-time"
+                    }
+                }
+            },
+            "ScrutinUpdatePB": {
+                "required": ["nom"],
+                "type": "object",
+                "properties": {
+                    "nom": {
+                        "type": "string"
+                    },
+                    "description": {
+                        "type": "string"
+                    }
+                }
+            },
+            "ApiResponseScrutinRB": {
+                "type": "object",
+                "properties": {
+                    "success": {
+                        "type": "boolean"
+                    },
+                    "message": {
+                        "type": "string"
+                    },
+                    "code": {
+                        "type": "string"
+                    },
+                    "data": {
+                        "$ref": "#/components/schemas/ScrutinRB"
+                    }
+                }
+            },
+            "ScrutinRB": {
+                "type": "object",
+                "properties": {
+                    "id": {
+                        "type": "integer",
+                        "format": "int32"
+                    },
+                    "nom": {
+                        "type": "string"
+                    },
+                    "description": {
+                        "type": "string"
+                    },
+                    "statut": {
+                        "type": "string"
+                    },
+                    "collegeId": {
+                        "type": "integer",
+                        "format": "int32"
+                    },
+                    "createdAt": {
+                        "type": "string",
+                        "format": "date-time"
+                    },
+                    "updatedAt": {
+                        "type": "string",
+                        "format": "date-time"
+                    }
+                }
+            },
+            "PosteUpdatePB": {
+                "required": ["nom"],
+                "type": "object",
+                "properties": {
+                    "nom": {
+                        "type": "string"
+                    },
+                    "type": {
+                        "type": "string"
+                    },
+                    "description": {
+                        "type": "string"
+                    },
+                    "nombrePlaces": {
+                        "minimum": 1,
+                        "type": "integer",
+                        "format": "int32"
+                    }
+                }
+            },
+            "ApiResponsePosteRB": {
+                "type": "object",
+                "properties": {
+                    "success": {
+                        "type": "boolean"
+                    },
+                    "message": {
+                        "type": "string"
+                    },
+                    "code": {
+                        "type": "string"
+                    },
+                    "data": {
+                        "$ref": "#/components/schemas/PosteRB"
+                    }
+                }
+            },
+            "PosteRB": {
+                "type": "object",
+                "properties": {
+                    "id": {
+                        "type": "integer",
+                        "format": "int32"
+                    },
+                    "nom": {
+                        "type": "string"
+                    },
+                    "type": {
+                        "type": "string"
+                    },
+                    "description": {
+                        "type": "string"
+                    },
+                    "nombrePlaces": {
+                        "type": "integer",
+                        "format": "int32"
+                    },
+                    "scrutinId": {
+                        "type": "integer",
+                        "format": "int32"
+                    },
+                    "createdAt": {
+                        "type": "string",
+                        "format": "date-time"
+                    },
+                    "updatedAt": {
+                        "type": "string",
+                        "format": "date-time"
+                    }
+                }
+            },
+            "OrganisationUpdatePB": {
+                "type": "object",
+                "properties": {
+                    "nom": {
+                        "pattern": ".*\\S.*",
+                        "type": "string"
+                    },
+                    "adresse": {
+                        "type": "string"
+                    },
+                    "telephone": {
+                        "pattern": ".*\\S.*",
+                        "type": "string"
+                    }
+                }
+            },
+            "ApiResponseOrganisationRB": {
+                "type": "object",
+                "properties": {
+                    "success": {
+                        "type": "boolean"
+                    },
+                    "message": {
+                        "type": "string"
+                    },
+                    "code": {
+                        "type": "string"
+                    },
+                    "data": {
+                        "$ref": "#/components/schemas/OrganisationRB"
+                    }
+                }
+            },
+            "OrganisationRB": {
+                "type": "object",
+                "properties": {
+                    "id": {
+                        "type": "integer",
+                        "format": "int32"
+                    },
+                    "nom": {
+                        "type": "string"
+                    },
+                    "adresse": {
+                        "type": "string"
+                    },
+                    "email": {
+                        "type": "string"
+                    },
+                    "telephone": {
+                        "type": "string"
+                    },
+                    "statut": {
+                        "type": "string"
+                    },
+                    "createdAt": {
+                        "type": "string",
+                        "format": "date-time"
+                    },
+                    "updatedAt": {
+                        "type": "string",
+                        "format": "date-time"
+                    }
+                }
+            },
+            "ListeUpdatePB": {
+                "required": ["nom"],
+                "type": "object",
+                "properties": {
+                    "nom": {
+                        "type": "string"
+                    },
+                    "type": {
+                        "type": "string"
+                    },
+                    "description": {
+                        "type": "string"
+                    },
+                    "scrutinId": {
+                        "type": "integer",
+                        "format": "int32"
+                    }
+                }
+            },
+            "ApiResponseListeRB": {
+                "type": "object",
+                "properties": {
+                    "success": {
+                        "type": "boolean"
+                    },
+                    "message": {
+                        "type": "string"
+                    },
+                    "code": {
+                        "type": "string"
+                    },
+                    "data": {
+                        "$ref": "#/components/schemas/ListeRB"
+                    }
+                }
+            },
+            "ListeRB": {
+                "type": "object",
+                "properties": {
+                    "id": {
+                        "type": "integer",
+                        "format": "int32"
+                    },
+                    "nom": {
+                        "type": "string"
+                    },
+                    "type": {
+                        "type": "string"
+                    },
+                    "description": {
+                        "type": "string"
+                    },
+                    "scrutinId": {
+                        "type": "integer",
+                        "format": "int32"
+                    },
+                    "createdAt": {
+                        "type": "string",
+                        "format": "date-time"
+                    },
+                    "updatedAt": {
+                        "type": "string",
+                        "format": "date-time"
+                    }
+                }
+            },
+            "ElectionUpdatePB": {
+                "required": ["dateDebut", "dateFin", "nom", "typeElectionId"],
+                "type": "object",
+                "properties": {
+                    "nom": {
+                        "type": "string"
+                    },
+                    "description": {
+                        "type": "string"
+                    },
+                    "dateDebut": {
+                        "type": "string",
+                        "format": "date-time"
+                    },
+                    "dateFin": {
+                        "type": "string",
+                        "format": "date-time"
+                    },
+                    "typeElectionId": {
+                        "type": "integer",
+                        "format": "int32"
+                    }
+                }
+            },
+            "ApiResponseElectionRB": {
+                "type": "object",
+                "properties": {
+                    "success": {
+                        "type": "boolean"
+                    },
+                    "message": {
+                        "type": "string"
+                    },
+                    "code": {
+                        "type": "string"
+                    },
+                    "data": {
+                        "$ref": "#/components/schemas/ElectionRB"
+                    }
+                }
+            },
+            "ElectionRB": {
+                "type": "object",
+                "properties": {
+                    "id": {
+                        "type": "integer",
+                        "format": "int32"
+                    },
+                    "nom": {
+                        "type": "string"
+                    },
+                    "description": {
+                        "type": "string"
+                    },
+                    "dateDebut": {
+                        "type": "string",
+                        "format": "date-time"
+                    },
+                    "dateFin": {
+                        "type": "string",
+                        "format": "date-time"
+                    },
+                    "statut": {
+                        "type": "string"
+                    },
+                    "organisationId": {
+                        "type": "integer",
+                        "format": "int32"
+                    },
+                    "typeElectionId": {
+                        "type": "integer",
+                        "format": "int32"
+                    },
+                    "createdAt": {
+                        "type": "string",
+                        "format": "date-time"
+                    },
+                    "updatedAt": {
+                        "type": "string",
+                        "format": "date-time"
+                    }
+                }
+            },
+            "CollegeUpdatePB": {
+                "required": ["nom"],
+                "type": "object",
+                "properties": {
+                    "nom": {
+                        "type": "string"
+                    },
+                    "description": {
+                        "type": "string"
+                    }
+                }
+            },
+            "ApiResponseCollegeRB": {
+                "type": "object",
+                "properties": {
+                    "success": {
+                        "type": "boolean"
+                    },
+                    "message": {
+                        "type": "string"
+                    },
+                    "code": {
+                        "type": "string"
+                    },
+                    "data": {
+                        "$ref": "#/components/schemas/CollegeRB"
+                    }
+                }
+            },
+            "CollegeRB": {
+                "type": "object",
+                "properties": {
+                    "id": {
+                        "type": "integer",
+                        "format": "int32"
+                    },
+                    "nom": {
+                        "type": "string"
+                    },
+                    "description": {
+                        "type": "string"
+                    },
+                    "electionId": {
+                        "type": "integer",
+                        "format": "int32"
+                    },
+                    "createdAt": {
+                        "type": "string",
+                        "format": "date-time"
+                    },
+                    "updatedAt": {
+                        "type": "string",
+                        "format": "date-time"
+                    }
+                }
+            },
+            "CandidatUpdatePB": {
+                "type": "object",
+                "properties": {
+                    "ordre": {
+                        "type": "integer",
+                        "format": "int32"
+                    }
+                }
+            },
+            "ApiResponseCandidatRB": {
+                "type": "object",
+                "properties": {
+                    "success": {
+                        "type": "boolean"
+                    },
+                    "message": {
+                        "type": "string"
+                    },
+                    "code": {
+                        "type": "string"
+                    },
+                    "data": {
+                        "$ref": "#/components/schemas/CandidatRB"
+                    }
+                }
+            },
+            "CandidatRB": {
+                "type": "object",
+                "properties": {
+                    "id": {
+                        "type": "integer",
+                        "format": "int32"
+                    },
+                    "listeId": {
+                        "type": "integer",
+                        "format": "int32"
+                    },
+                    "posteId": {
+                        "type": "integer",
+                        "format": "int32"
+                    },
+                    "utilisateur": {
+                        "$ref": "#/components/schemas/UtilisateurRB"
+                    },
+                    "ordre": {
+                        "type": "integer",
+                        "format": "int32"
+                    },
+                    "statut": {
+                        "type": "string"
+                    }
+                }
+            },
+            "UtilisateurRB": {
+                "type": "object",
+                "properties": {
+                    "id": {
+                        "type": "integer",
+                        "format": "int32"
+                    },
+                    "nom": {
+                        "type": "string"
+                    },
+                    "prenom": {
+                        "type": "string"
+                    },
+                    "dateNaissance": {
+                        "type": "string",
+                        "format": "date-time"
+                    }
+                }
+            },
+            "BureauUpdatePB": {
+                "required": ["nom"],
+                "type": "object",
+                "properties": {
+                    "nom": {
+                        "type": "string"
+                    }
+                }
+            },
+            "ApiResponseBureauRB": {
+                "type": "object",
+                "properties": {
+                    "success": {
+                        "type": "boolean"
+                    },
+                    "message": {
+                        "type": "string"
+                    },
+                    "code": {
+                        "type": "string"
+                    },
+                    "data": {
+                        "$ref": "#/components/schemas/BureauRB"
+                    }
+                }
+            },
+            "BureauRB": {
+                "type": "object",
+                "properties": {
+                    "id": {
+                        "type": "integer",
+                        "format": "int32"
+                    },
+                    "nom": {
+                        "type": "string"
+                    },
+                    "collegeId": {
+                        "type": "integer",
+                        "format": "int32"
+                    },
+                    "bureauCentralId": {
+                        "type": "integer",
+                        "format": "int32"
+                    },
+                    "createdAt": {
+                        "type": "string",
+                        "format": "date-time"
+                    },
+                    "updatedAt": {
+                        "type": "string",
+                        "format": "date-time"
+                    }
+                }
+            },
+            "MembreBvUpdatePB": {
+                "required": ["role"],
+                "type": "object",
+                "properties": {
+                    "role": {
+                        "type": "string"
+                    }
+                }
+            },
+            "ApiResponseMembreBvRB": {
+                "type": "object",
+                "properties": {
+                    "success": {
+                        "type": "boolean"
+                    },
+                    "message": {
+                        "type": "string"
+                    },
+                    "code": {
+                        "type": "string"
+                    },
+                    "data": {
+                        "$ref": "#/components/schemas/MembreBvRB"
+                    }
+                }
+            },
+            "MembreBvRB": {
+                "type": "object",
+                "properties": {
+                    "membreId": {
+                        "type": "integer",
+                        "format": "int32"
+                    },
+                    "bureauId": {
+                        "type": "integer",
+                        "format": "int32"
+                    },
+                    "utilisateur": {
+                        "$ref": "#/components/schemas/UtilisateurRB"
+                    },
+                    "role": {
+                        "type": "string"
+                    },
+                    "statut": {
+                        "type": "string"
+                    },
+                    "createdAt": {
+                        "type": "string",
+                        "format": "date-time"
+                    },
+                    "updatedAt": {
+                        "type": "string",
+                        "format": "date-time"
+                    }
+                }
+            },
+            "TourCreatePB": {
+                "required": ["numero", "scrutinId"],
+                "type": "object",
+                "properties": {
+                    "numero": {
+                        "type": "integer",
+                        "format": "int32"
+                    },
+                    "dateDebut": {
+                        "type": "string",
+                        "format": "date-time"
+                    },
+                    "dateFin": {
+                        "type": "string",
+                        "format": "date-time"
+                    },
+                    "scrutinId": {
+                        "type": "integer",
+                        "format": "int32"
+                    }
+                }
+            },
+            "RegleElectoralCreatePB": {
+                "required": ["modeRepartition"],
+                "type": "object",
+                "properties": {
+                    "quorum": {
+                        "type": "number"
+                    },
+                    "majoriteAbsolue": {
+                        "type": "integer",
+                        "format": "int32"
+                    },
+                    "majoritePourcentage": {
+                        "type": "number"
+                    },
+                    "seuilAccesTourSuivant": {
+                        "type": "number"
+                    },
+                    "maxCandidatsTourSuivant": {
+                        "type": "integer",
+                        "format": "int32"
+                    },
+                    "modeRepartition": {
+                        "type": "string"
+                    },
+                    "seuilElimination": {
+                        "type": "number"
+                    }
+                }
+            },
+            "ParticipationCreatePB": {
+                "required": ["listeId"],
+                "type": "object",
+                "properties": {
+                    "listeId": {
+                        "type": "integer",
+                        "format": "int32"
+                    }
+                }
+            },
+            "ApiResponseParticipationRB": {
+                "type": "object",
+                "properties": {
+                    "success": {
+                        "type": "boolean"
+                    },
+                    "message": {
+                        "type": "string"
+                    },
+                    "code": {
+                        "type": "string"
+                    },
+                    "data": {
+                        "$ref": "#/components/schemas/ParticipationRB"
+                    }
+                }
+            },
+            "ListeShortRB": {
+                "type": "object",
+                "properties": {
+                    "id": {
+                        "type": "integer",
+                        "format": "int32"
+                    },
+                    "nom": {
+                        "type": "string"
+                    }
+                }
+            },
+            "ParticipationRB": {
+                "type": "object",
+                "properties": {
+                    "participationId": {
+                        "type": "integer",
+                        "format": "int32"
+                    },
+                    "liste": {
+                        "$ref": "#/components/schemas/ListeShortRB"
+                    },
+                    "tourId": {
+                        "type": "integer",
+                        "format": "int32"
+                    },
+                    "createdAt": {
+                        "type": "string",
+                        "format": "date-time"
+                    },
+                    "updatedAt": {
+                        "type": "string",
+                        "format": "date-time"
+                    }
+                }
+            },
+            "ScrutinCreatePB": {
+                "required": ["collegeId", "nom"],
+                "type": "object",
+                "properties": {
+                    "nom": {
+                        "type": "string"
+                    },
+                    "description": {
+                        "type": "string"
+                    },
+                    "collegeId": {
+                        "type": "integer",
+                        "format": "int32"
+                    }
+                }
+            },
+            "PosteCreatePB": {
+                "required": ["nom"],
+                "type": "object",
+                "properties": {
+                    "nom": {
+                        "type": "string"
+                    },
+                    "type": {
+                        "type": "string"
+                    },
+                    "description": {
+                        "type": "string"
+                    },
+                    "nombrePlaces": {
+                        "minimum": 1,
+                        "type": "integer",
+                        "format": "int32"
+                    }
+                }
+            },
+            "OrganisationCreatePB": {
+                "required": ["nom", "telephone"],
+                "type": "object",
+                "properties": {
+                    "nom": {
+                        "type": "string"
+                    },
+                    "adresse": {
+                        "type": "string"
+                    },
+                    "email": {
+                        "type": "string"
+                    },
+                    "telephone": {
+                        "type": "string"
+                    }
+                }
+            },
+            "ListeCreatePB": {
+                "required": ["nom"],
+                "type": "object",
+                "properties": {
+                    "nom": {
+                        "type": "string"
+                    },
+                    "type": {
+                        "type": "string"
+                    },
+                    "description": {
+                        "type": "string"
+                    },
+                    "scrutinId": {
+                        "type": "integer",
+                        "format": "int32"
+                    }
+                }
+            },
+            "FormationListeCreatePB": {
+                "required": ["formationId"],
+                "type": "object",
+                "properties": {
+                    "formationId": {
+                        "type": "integer",
+                        "format": "int32"
+                    },
+                    "pourcentage": {
+                        "maximum": 100.0,
+                        "exclusiveMaximum": false,
+                        "minimum": 0.0,
+                        "exclusiveMinimum": false,
+                        "type": "number"
+                    }
+                }
+            },
+            "ApiResponseFormationListeRB": {
+                "type": "object",
+                "properties": {
+                    "success": {
+                        "type": "boolean"
+                    },
+                    "message": {
+                        "type": "string"
+                    },
+                    "code": {
+                        "type": "string"
+                    },
+                    "data": {
+                        "$ref": "#/components/schemas/FormationListeRB"
+                    }
+                }
+            },
+            "FormationListeRB": {
+                "type": "object",
+                "properties": {
+                    "id": {
+                        "type": "integer",
+                        "format": "int32"
+                    },
+                    "formation": {
+                        "$ref": "#/components/schemas/FormationRB"
+                    },
+                    "listeId": {
+                        "type": "integer",
+                        "format": "int32"
+                    },
+                    "pourcentage": {
+                        "type": "number"
+                    }
+                }
+            },
+            "FormationRB": {
+                "type": "object",
+                "properties": {
+                    "id": {
+                        "type": "integer",
+                        "format": "int32"
+                    },
+                    "nom": {
+                        "type": "string"
+                    },
+                    "pays": {
+                        "type": "string"
+                    },
+                    "sigle": {
+                        "type": "string"
+                    },
+                    "type": {
+                        "type": "string"
+                    },
+                    "description": {
+                        "type": "string"
+                    },
+                    "createdAt": {
+                        "type": "string",
+                        "format": "date-time"
+                    },
+                    "updatedAt": {
+                        "type": "string",
+                        "format": "date-time"
+                    }
+                }
+            },
+            "ElectionCreatePB": {
+                "required": ["dateDebut", "dateFin", "nom", "typeElectionId"],
+                "type": "object",
+                "properties": {
+                    "nom": {
+                        "type": "string"
+                    },
+                    "description": {
+                        "type": "string"
+                    },
+                    "dateDebut": {
+                        "type": "string",
+                        "format": "date-time"
+                    },
+                    "dateFin": {
+                        "type": "string",
+                        "format": "date-time"
+                    },
+                    "typeElectionId": {
+                        "type": "integer",
+                        "format": "int32"
+                    }
+                }
+            },
+            "CollegeCreatePB": {
+                "required": ["electionId", "nom"],
+                "type": "object",
+                "properties": {
+                    "nom": {
+                        "type": "string"
+                    },
+                    "description": {
+                        "type": "string"
+                    },
+                    "electionId": {
+                        "type": "integer",
+                        "format": "int32"
+                    }
+                }
+            },
+            "BureauCentralCreatePB": {
+                "required": ["nom"],
+                "type": "object",
+                "properties": {
+                    "nom": {
+                        "type": "string"
+                    }
+                }
+            },
+            "ApiResponseBureauCentralRB": {
+                "type": "object",
+                "properties": {
+                    "success": {
+                        "type": "boolean"
+                    },
+                    "message": {
+                        "type": "string"
+                    },
+                    "code": {
+                        "type": "string"
+                    },
+                    "data": {
+                        "$ref": "#/components/schemas/BureauCentralRB"
+                    }
+                }
+            },
+            "BureauCentralRB": {
+                "type": "object",
+                "properties": {
+                    "id": {
+                        "type": "integer",
+                        "format": "int32"
+                    },
+                    "nom": {
+                        "type": "string"
+                    },
+                    "collegeId": {
+                        "type": "integer",
+                        "format": "int32"
+                    },
+                    "createdAt": {
+                        "type": "string",
+                        "format": "date-time"
+                    },
+                    "updatedAt": {
+                        "type": "string",
+                        "format": "date-time"
+                    }
+                }
+            },
+            "CandidatCreatePB": {
+                "required": ["listeId", "posteId", "utilisateurId"],
+                "type": "object",
+                "properties": {
+                    "listeId": {
+                        "type": "integer",
+                        "format": "int32"
+                    },
+                    "posteId": {
+                        "type": "integer",
+                        "format": "int32"
+                    },
+                    "utilisateurId": {
+                        "type": "integer",
+                        "format": "int32"
+                    },
+                    "ordre": {
+                        "type": "integer",
+                        "format": "int32"
+                    }
+                }
+            },
+            "BureauCreatePB": {
+                "required": ["collegeId", "nom"],
+                "type": "object",
+                "properties": {
+                    "nom": {
+                        "type": "string"
+                    },
+                    "collegeId": {
+                        "type": "integer",
+                        "format": "int32"
+                    },
+                    "bureauCentralId": {
+                        "type": "integer",
+                        "format": "int32"
+                    }
+                }
+            },
+            "MembreBvCreateOnBureauPB": {
+                "required": ["role", "utilisateurId"],
+                "type": "object",
+                "properties": {
+                    "utilisateurId": {
+                        "type": "integer",
+                        "format": "int32"
+                    },
+                    "role": {
+                        "type": "string"
+                    }
+                }
+            },
+            "ElecteurCreatePB": {
+                "required": ["numeroElecteur", "utilisateurId"],
+                "type": "object",
+                "properties": {
+                    "utilisateurId": {
+                        "type": "integer",
+                        "format": "int32"
+                    },
+                    "numeroElecteur": {
+                        "type": "string"
+                    }
+                }
+            },
+            "ApiResponseElecteurRB": {
+                "type": "object",
+                "properties": {
+                    "success": {
+                        "type": "boolean"
+                    },
+                    "message": {
+                        "type": "string"
+                    },
+                    "code": {
+                        "type": "string"
+                    },
+                    "data": {
+                        "$ref": "#/components/schemas/ElecteurRB"
+                    }
+                }
+            },
+            "ElecteurRB": {
+                "type": "object",
+                "properties": {
+                    "electeurId": {
+                        "type": "integer",
+                        "format": "int32"
+                    },
+                    "bureauId": {
+                        "type": "integer",
+                        "format": "int32"
+                    },
+                    "utilisateur": {
+                        "$ref": "#/components/schemas/UtilisateurRB"
+                    },
+                    "numeroElecteur": {
+                        "type": "string"
+                    },
+                    "statut": {
+                        "type": "string"
+                    },
+                    "createdAt": {
+                        "type": "string",
+                        "format": "date-time"
+                    },
+                    "updatedAt": {
+                        "type": "string",
+                        "format": "date-time"
+                    }
+                }
+            },
+            "ApiResponseListTourRB": {
+                "type": "object",
+                "properties": {
+                    "success": {
+                        "type": "boolean"
+                    },
+                    "message": {
+                        "type": "string"
+                    },
+                    "code": {
+                        "type": "string"
+                    },
+                    "data": {
+                        "type": "array",
+                        "items": {
+                            "$ref": "#/components/schemas/TourRB"
+                        }
+                    }
+                }
+            },
+            "ApiResponseListParticipationRB": {
+                "type": "object",
+                "properties": {
+                    "success": {
+                        "type": "boolean"
+                    },
+                    "message": {
+                        "type": "string"
+                    },
+                    "code": {
+                        "type": "string"
+                    },
+                    "data": {
+                        "type": "array",
+                        "items": {
+                            "$ref": "#/components/schemas/ParticipationRB"
+                        }
+                    }
+                }
+            },
+            "ApiResponseListScrutinRB": {
+                "type": "object",
+                "properties": {
+                    "success": {
+                        "type": "boolean"
+                    },
+                    "message": {
+                        "type": "string"
+                    },
+                    "code": {
+                        "type": "string"
+                    },
+                    "data": {
+                        "type": "array",
+                        "items": {
+                            "$ref": "#/components/schemas/ScrutinRB"
+                        }
+                    }
+                }
+            },
+            "ApiResponseListPosteRB": {
+                "type": "object",
+                "properties": {
+                    "success": {
+                        "type": "boolean"
+                    },
+                    "message": {
+                        "type": "string"
+                    },
+                    "code": {
+                        "type": "string"
+                    },
+                    "data": {
+                        "type": "array",
+                        "items": {
+                            "$ref": "#/components/schemas/PosteRB"
+                        }
+                    }
+                }
+            },
+            "ApiResponseListUtilisateurReadRB": {
+                "type": "object",
+                "properties": {
+                    "success": {
+                        "type": "boolean"
+                    },
+                    "message": {
+                        "type": "string"
+                    },
+                    "code": {
+                        "type": "string"
+                    },
+                    "data": {
+                        "type": "array",
+                        "items": {
+                            "$ref": "#/components/schemas/UtilisateurReadRB"
+                        }
+                    }
+                }
+            },
+            "UtilisateurReadRB": {
+                "type": "object",
+                "properties": {
+                    "id": {
+                        "type": "integer",
+                        "format": "int32"
+                    },
+                    "nom": {
+                        "type": "string"
+                    },
+                    "prenom": {
+                        "type": "string"
+                    },
+                    "email": {
+                        "type": "string"
+                    },
+                    "statut": {
+                        "type": "string"
+                    },
+                    "telephone": {
+                        "type": "string"
+                    },
+                    "role": {
+                        "type": "string"
+                    },
+                    "dateNaissance": {
+                        "type": "string",
+                        "format": "date-time"
+                    },
+                    "adresse": {
+                        "type": "string"
+                    },
+                    "organisationId": {
+                        "type": "integer",
+                        "format": "int32"
+                    }
+                }
+            },
+            "ApiResponseListListeRB": {
+                "type": "object",
+                "properties": {
+                    "success": {
+                        "type": "boolean"
+                    },
+                    "message": {
+                        "type": "string"
+                    },
+                    "code": {
+                        "type": "string"
+                    },
+                    "data": {
+                        "type": "array",
+                        "items": {
+                            "$ref": "#/components/schemas/ListeRB"
+                        }
+                    }
+                }
+            },
+            "ApiResponseListFormationListeRB": {
+                "type": "object",
+                "properties": {
+                    "success": {
+                        "type": "boolean"
+                    },
+                    "message": {
+                        "type": "string"
+                    },
+                    "code": {
+                        "type": "string"
+                    },
+                    "data": {
+                        "type": "array",
+                        "items": {
+                            "$ref": "#/components/schemas/FormationListeRB"
+                        }
+                    }
+                }
+            },
+            "ApiResponseListElectionRB": {
+                "type": "object",
+                "properties": {
+                    "success": {
+                        "type": "boolean"
+                    },
+                    "message": {
+                        "type": "string"
+                    },
+                    "code": {
+                        "type": "string"
+                    },
+                    "data": {
+                        "type": "array",
+                        "items": {
+                            "$ref": "#/components/schemas/ElectionRB"
+                        }
+                    }
+                }
+            },
+            "ApiResponseListCollegeRB": {
+                "type": "object",
+                "properties": {
+                    "success": {
+                        "type": "boolean"
+                    },
+                    "message": {
+                        "type": "string"
+                    },
+                    "code": {
+                        "type": "string"
+                    },
+                    "data": {
+                        "type": "array",
+                        "items": {
+                            "$ref": "#/components/schemas/CollegeRB"
+                        }
+                    }
+                }
+            },
+            "ApiResponseListBureauCentralRB": {
+                "type": "object",
+                "properties": {
+                    "success": {
+                        "type": "boolean"
+                    },
+                    "message": {
+                        "type": "string"
+                    },
+                    "code": {
+                        "type": "string"
+                    },
+                    "data": {
+                        "type": "array",
+                        "items": {
+                            "$ref": "#/components/schemas/BureauCentralRB"
+                        }
+                    }
+                }
+            },
+            "ApiResponseListCandidatRB": {
+                "type": "object",
+                "properties": {
+                    "success": {
+                        "type": "boolean"
+                    },
+                    "message": {
+                        "type": "string"
+                    },
+                    "code": {
+                        "type": "string"
+                    },
+                    "data": {
+                        "type": "array",
+                        "items": {
+                            "$ref": "#/components/schemas/CandidatRB"
+                        }
+                    }
+                }
+            },
+            "ApiResponseListBureauRB": {
+                "type": "object",
+                "properties": {
+                    "success": {
+                        "type": "boolean"
+                    },
+                    "message": {
+                        "type": "string"
+                    },
+                    "code": {
+                        "type": "string"
+                    },
+                    "data": {
+                        "type": "array",
+                        "items": {
+                            "$ref": "#/components/schemas/BureauRB"
+                        }
+                    }
+                }
+            },
+            "ApiResponseListMembreBvRB": {
+                "type": "object",
+                "properties": {
+                    "success": {
+                        "type": "boolean"
+                    },
+                    "message": {
+                        "type": "string"
+                    },
+                    "code": {
+                        "type": "string"
+                    },
+                    "data": {
+                        "type": "array",
+                        "items": {
+                            "$ref": "#/components/schemas/MembreBvRB"
+                        }
+                    }
+                }
+            },
+            "ApiResponseListElecteurRB": {
+                "type": "object",
+                "properties": {
+                    "success": {
+                        "type": "boolean"
+                    },
+                    "message": {
+                        "type": "string"
+                    },
+                    "code": {
+                        "type": "string"
+                    },
+                    "data": {
+                        "type": "array",
+                        "items": {
+                            "$ref": "#/components/schemas/ElecteurRB"
+                        }
+                    }
+                }
+            },
+            "ApiResponseString": {
+                "type": "object",
+                "properties": {
+                    "success": {
+                        "type": "boolean"
+                    },
+                    "message": {
+                        "type": "string"
+                    },
+                    "code": {
+                        "type": "string"
+                    },
+                    "data": {
+                        "type": "string"
+                    }
+                }
+            },
+            "ApiResponseObject": {
+                "type": "object",
+                "properties": {
+                    "success": {
+                        "type": "boolean"
+                    },
+                    "message": {
+                        "type": "string"
+                    },
+                    "code": {
+                        "type": "string"
+                    },
+                    "data": {
+                        "type": "object"
+                    }
+                }
+            }
+        },
+        "securitySchemes": {
+            "bearerAuth": {
+                "type": "http",
+                "scheme": "bearer"
+            }
+        }
+    }
+}

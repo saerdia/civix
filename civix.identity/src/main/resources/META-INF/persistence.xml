@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<persistence version="2.1" xmlns="http://xmlns.jcp.org/xml/ns/persistence" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://xmlns.jcp.org/xml/ns/persistence http://xmlns.jcp.org/xml/ns/persistence/persistence_2_1.xsd">
+  <persistence-unit name="tms.projects_civix-election_jar_1.0.0-SNAPSHOTPU" transaction-type="RESOURCE_LOCAL">
+    <provider>org.eclipse.persistence.jpa.PersistenceProvider</provider>
+    <class>civix.election.domain.entities.civix.AuditLog</class>
+    <class>civix.election.domain.entities.civix.College</class>
+    <class>civix.election.domain.entities.civix.Electeur</class>
+    <class>civix.election.domain.entities.civix.MembreBcv</class>
+    <class>civix.election.domain.entities.civix.Deplouillement</class>
+    <class>civix.election.domain.entities.civix.Emargement</class>
+    <class>civix.election.domain.entities.civix.AttributionPoste</class>
+    <class>civix.election.domain.entities.civix.RegleElectoral</class>
+    <class>civix.election.domain.entities.civix.Tour</class>
+    <class>civix.election.domain.entities.civix.Utilisateur</class>
+    <class>civix.election.domain.entities.civix.Urne</class>
+    <class>civix.election.domain.entities.civix.Organisation</class>
+    <class>civix.election.domain.entities.civix.BureauCentral</class>
+    <class>civix.election.domain.entities.civix.Password</class>
+    <class>civix.election.domain.entities.civix.Election</class>
+    <class>civix.election.domain.entities.civix.Liste</class>
+    <class>civix.election.domain.entities.civix.Poste</class>
+    <class>civix.election.domain.entities.civix.Resultat</class>
+    <class>civix.election.domain.entities.civix.Bureau</class>
+    <class>civix.election.domain.entities.civix.Scrutin</class>
+    <class>civix.election.domain.entities.civix.MembreBv</class>
+    <class>civix.election.domain.entities.civix.Vote</class>
+    <class>civix.election.domain.entities.civix.Participation</class>
+    <class>civix.election.domain.entities.civix.Candidat</class>
+    <class>civix.election.domain.entities.civix.Token</class>
+    <class>civix.election.domain.entities.civix.Session</class>
+    <class>civix.identity.domain.entities.civix.Parameter</class>
+    <class>civix.identity.domain.entities.civix.Token</class>
+    <class>civix.identity.domain.entities.civix.Password</class>
+    <class>civix.identity.domain.entities.civix.Utilisateur</class>
+    <class>civix.identity.domain.entities.civix.Session</class>
+    <class>civix.identity.domain.entities.civix.Token_1</class>
+    <properties>
+      <property name="javax.persistence.jdbc.url" value="jdbc:mysql://localhost:3306/civix?serverTimezone=UTC"/>
+      <property name="javax.persistence.jdbc.user" value="civix-app"/>
+      <property name="javax.persistence.jdbc.driver" value="com.mysql.cj.jdbc.Driver"/>
+      <property name="javax.persistence.jdbc.password" value="dXEF-j1iPe3OL"/>
+    </properties>
+  </persistence-unit>
+</persistence>
